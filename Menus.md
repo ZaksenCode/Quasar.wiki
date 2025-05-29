@@ -70,5 +70,3 @@ menu.setTitle(Component.translatable("text.game.class_choice"))
 menu.setElement(0, 0, BackgroundElement(9, 3))
 menu.addViewer(player)
 ```
-
-But be aware with gui elements. It can't overlaps other one! So if you try to set two elements at one position or on other element you will get exception.
